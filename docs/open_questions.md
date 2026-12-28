@@ -18,7 +18,7 @@ Decision needed:
 ### OQ-001
 Status: unresolved
 Question: Which authentication, credential-delivery, user-identity, and access-revocation model replaces direct browser MQTT credentials before public or customer deployment?
-Affected files: `docs/decisions/0005-prototype-pwa-direct-mqtt.md`, `ui/pwa/src/mqtt-config.js`, `docs/mqtt_topic_registry.md`
+Affected files: `docs/decisions/0005-prototype-pwa-direct-mqtt.md`, `docs/decisions/0011-emqx-platform-migration.md`, `ui/pwa/src/mqtt-config.js`, `docs/mqtt_topic_registry.md`
 Decision needed: production access model and migration point
 
 ### OQ-002

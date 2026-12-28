@@ -1,6 +1,6 @@
 # Decision 0005: Prototype PWA direct MQTT access
 
-Status: accepted
+Status: accepted; provider selection superseded by Decision 0011
 Date: 2026-08-01
 
 ## Decision

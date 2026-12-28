@@ -72,3 +72,28 @@
 - The two channel corrections were adjusted through the PWA. The final numeric
   offset values and simultaneous reference readings were not reported, so the
   calibration outcome remains unverified quantitatively.
+
+## EXP-2026-12-19-01: Controller telemetry after EMQX migration
+
+- Status: **confirmed**
+- Date: 2026-12-19
+- Firmware/commit: installed firmware version not reported; documentation and
+  PWA migration prepared against repository `HEAD` `1c8c26e`
+- Hardware: Vazon V3 controller; device identifier and hardware revision not
+  additionally reported for this observation
+- Hypothesis: the controller can connect to the new EMQX Cloud deployment and
+  publish its telemetry there
+- Conditions and method: user observation of the already migrated controller
+  and incoming telemetry on EMQX; no repository firmware change was made
+- Observed result: the controller is connected to EMQX and telemetry arrives
+- Conclusion: controller-to-EMQX telemetry transport is operational under the
+  reported conditions
+- PWA deployment result: the EMQX endpoint and service-worker cache `v16` were
+  deployed to Cloudflare Worker version
+  `faa30fd9-2f1e-4854-bc78-4e70504ba12e`; live HTTP reads confirmed both
+  values. The live OTA manifest and all published firmware binaries matched
+  the unchanged repository files by SHA-256.
+- Follow-up: after deploying the migrated PWA, verify browser connection,
+  retained-state reception, and one command/state round trip
+- Applicability limits: confirms reported controller telemetry only; it does
+  not yet confirm the updated PWA connection or command path

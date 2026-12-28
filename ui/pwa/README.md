@@ -7,7 +7,7 @@ Scope: PWA UI layout, menu navigation, actions, MQTT state rendering, and comman
 ## Purpose
 
 ```text
-Provide a PWA UI connected directly to the prototype HiveMQ Cloud cluster.
+Provide a PWA UI connected directly to the EMQX Cloud deployment.
 ```
 
 ## Current Scope
@@ -81,7 +81,7 @@ src/mock-state.js
     retained reference fixture matching docs/v3_data_model.md
 
 src/mqtt-config.js
-    prototype HiveMQ WebSocket endpoint and dedicated PWA credentials
+    EMQX WebSocket endpoint and dedicated PWA credentials
 
 src/mqtt/mqtt-client.js
     MQTT.js connection, subscription, reconnect, and command publishing
@@ -117,13 +117,13 @@ src/styles.css
 ## MQTT Prototype
 
 ```text
-The browser connects directly to HiveMQ Cloud over WSS and discovers serial
+The browser connects directly to EMQX Cloud over WSS and discovers serial
 number 02 from topics matching `Vazon_02_yyyyyy`.
 ```
 
 The browser dependency is pinned to MQTT.js 5.15.2 from unpkg. The prototype
-credential is intentionally visible in browser assets under accepted Decision
-0005 and must be replaced before public or customer deployment.
+credential is intentionally visible in browser assets under Decisions 0005
+and 0011 and must be replaced before public or customer deployment.
 
 ## Next UI Step
 

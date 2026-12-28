@@ -1,5 +1,5 @@
 export const mqttConfig = Object.freeze({
-  endpoint: 'wss://fc1e785f4f774c3cae2ea6cce1d5a607.s1.eu.hivemq.cloud:8884/mqtt',
+  endpoint: 'wss://ue7f0171.aka.eu-central-1.emqxsl.com:8084/mqtt',
   username: 'Vazon_v3_02_ui_dev',
   password: 'Vazon_v3_02_ui_dev',
   topicRoot: 'vazon/v3',
